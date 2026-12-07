@@ -1,0 +1,9 @@
+# Query: info@kratos-equipment.com
+# ContextLines: 1
+
+1 result - 1 file
+
+src\data\site.js:
+   9      'KRATOS provides reliable heavy equipment rental, maintenance, and technical support for construction, mining, and infrastructure projects.',
+  10:   email: 'simar', // placeholder
+  11    phone: '+62 21 5555 0123', // placeholder
