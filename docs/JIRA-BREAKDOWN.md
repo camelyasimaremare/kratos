@@ -72,13 +72,13 @@ setiap section.
 | Gallery data | Data proyek dan path foto |
 
 ### Task 8 — Contact us
-**Deskripsi:** Informasi kontak dan form pesan dengan validasi; pesan dikirim lewat WhatsApp atau Gmail.
+**Deskripsi:** Informasi kontak dan form pesan dengan validasi; pesan dikirim ke email penerima lewat EmailJS.
 | Subtask | Deskripsi |
 |---|---|
 | Section layout | Info kontak + form (`ContactSection.vue`) |
 | Form field component | Input reusable dengan pesan error (`FormField.vue`) |
 | Form validation | Nama dan pesan wajib, email opsional tapi harus valid |
-| WhatsApp / Gmail integration | Pembuat link pesan terisi (`utils/contact.js`) |
+| Email integration (EmailJS) | Pengiriman pesan form ke email penerima lewat EmailJS, kunci disimpan di `.env` |
 
 ### Task 9 — Footer
 **Deskripsi:** Logo, deskripsi, quick links, informasi kontak, copyright.
