@@ -1,6 +1,6 @@
 # KRATOS — Heavy Equipment Landing Page
 
-Landing page marketing perusahaan alat berat. **Vue 3 (Composition API) + Vite**, tanpa backend.
+Landing page marketing perusahaan alat berat. **Vue 3 (Composition API) + Vite**, tanpa backend sendiri.
 
 ## Menjalankan
 
@@ -8,6 +8,17 @@ Landing page marketing perusahaan alat berat. **Vue 3 (Composition API) + Vite**
     npm run dev       # development  -> http://localhost:5173
     npm run build     # build produksi
     npm run preview   # cek hasil build
+
+## Konfigurasi form kontak (EmailJS)
+
+Buat file `.env` di folder utama (sejajar dengan `package.json`):
+
+    VITE_EMAILJS_SERVICE_ID=isi_service_id
+    VITE_EMAILJS_TEMPLATE_ID=isi_template_id
+    VITE_EMAILJS_PUBLIC_KEY=isi_public_key
+
+Nilainya diambil dari dashboard emailjs.com. File `.env` sudah masuk `.gitignore`
+sehingga tidak ikut ke Git. Setelah mengubah `.env`, jalankan ulang `npm run dev`.
 
 ## Struktur project
 
@@ -28,7 +39,6 @@ Landing page marketing perusahaan alat berat. **Vue 3 (Composition API) + Vite**
         Icon.vue  BrandLogo.vue                        <- elemen dasar reusable
       data/
         site.js  equipment.js  services.js             <- data statis (ubah konten di sini)
-      utils/contact.js         link WhatsApp & Gmail
       composables/useCountUp.js
       directives/reveal.js
 
@@ -37,7 +47,7 @@ Landing page marketing perusahaan alat berat. **Vue 3 (Composition API) + Vite**
 **1. Component dipisah berdasarkan fungsi dan dipanggil ulang.**
 Contoh: `EquipmentCard.vue` ditulis sekali, dipanggil 5 kali lewat `v-for` di
 `EquipmentSection.vue`. Hal yang sama untuk `ServiceCard`, `FeatureCard`, `ProjectCard`,
-`FormField`, dan `SectionHeading`. Data dipisah dari tampilan (folder `data/`).
+dan `SectionHeading`. Data dipisah dari tampilan (folder `data/`).
 
 **2. Responsive dikerjakan bersama tiap section, dan terpusat.**
 Aturan responsive yang umum ada di satu tempat: bagian 8 `src/style.css`.
@@ -52,10 +62,10 @@ Jarak section dan gutter memakai token `--section-py` dan `--gutter` yang diubah
 breakpoint. Media query yang tersisa di komponen hanya yang spesifik komponen tersebut
 (menu hamburger di `Navbar`, tombol scroll di `HeroSection`).
 
-**3. Contact tanpa backend.**
-Form divalidasi (nama, pesan; email opsional). Tombol **WhatsApp** membuka `wa.me` dengan
-pesan terisi, tombol **Gmail** membuka compose Gmail dengan penerima, subjek, dan isi terisi.
-Nomor dan email diambil dari `data/site.js`.
+**3. Contact tanpa backend sendiri.**
+Form divalidasi di sisi browser (nama, email, pesan). Setelah valid, pesan dikirim lewat
+layanan EmailJS langsung dari browser ke email penerima, jadi tidak perlu membuat server
+sendiri. Service ID, Template ID, dan Public Key dibaca dari file `.env`.
 
 ## Gambar
 Lihat `public/images/README.md`.
