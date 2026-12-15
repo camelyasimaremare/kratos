@@ -49,6 +49,7 @@ async function send() {
   status.value = ''
   if (!validateAll()) return
 
+<<<<<<< HEAD
   const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID?.trim()
   const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID?.trim()
   const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY?.trim()
@@ -65,13 +66,24 @@ async function send() {
     await emailjs.send(
       serviceId,
       templateId,
+=======
+  sending.value = true
+  try {
+    await emailjs.send(
+      import.meta.env.VITE_EMAILJS_SERVICE_ID,
+      import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
+>>>>>>> bc496f5 (feat(KKRAT-21): implement navigation bar and mobile menu)
       {
         name: form.name.trim(),
         email: form.email.trim() || 'Tidak diisi',
         phone: form.phone.trim() || 'Tidak diisi',
         message: form.message.trim(),
       },
+<<<<<<< HEAD
       { publicKey },
+=======
+      { publicKey: import.meta.env.VITE_EMAILJS_PUBLIC_KEY },
+>>>>>>> bc496f5 (feat(KKRAT-21): implement navigation bar and mobile menu)
     )
     status.value = 'success'
     notice.value = 'Thank you! Your message has been sent. We will get back to you soon.'
@@ -80,11 +92,17 @@ async function send() {
     form.phone = ''
     form.message = ''
   } catch (err) {
+<<<<<<< HEAD
     console.error('Detail error EmailJS:', err?.status, err?.text || err)
     status.value = 'error'
     notice.value = err?.text
       ? `Gagal mengirim: ${err.text}`
       : 'Sorry, something went wrong. Please try again in a moment.'
+=======
+    console.error(err)
+    status.value = 'error'
+    notice.value = 'Sorry, something went wrong. Please try again in a moment.'
+>>>>>>> bc496f5 (feat(KKRAT-21): implement navigation bar and mobile menu)
   } finally {
     sending.value = false
   }
