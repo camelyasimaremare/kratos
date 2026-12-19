@@ -1,0 +1,50 @@
+[35m.gitignore[m[36m:[m[32m25[m[36m:[m[1;31m<<<<<<<[m HEAD
+[35m.gitignore[m[36m:[m[32m28[m[36m:[m[1;31m=======[m
+[35m.gitignore[m[36m:[m[32m29[m[36m:[m[1;31m>>>>>>>[m bc496f5 (feat(KKRAT-21): implement navigation bar and mobile menu)
+[35mREADME.md[m[36m:[m[32m3[m[36m:[m[1;31m<<<<<<<[m HEAD
+[35mREADME.md[m[36m:[m[32m5[m[36m:[m[1;31m=======[m
+[35mREADME.md[m[36m:[m[32m7[m[36m:[m[1;31m>>>>>>>[m bc496f5 (feat(KKRAT-21): implement navigation bar and mobile menu)
+[35mREADME.md[m[36m:[m[32m16[m[36m:[m[1;31m<<<<<<<[m HEAD
+[35mREADME.md[m[36m:[m[32m28[m[36m:[m[1;31m=======[m
+[35mREADME.md[m[36m:[m[32m29[m[36m:[m[1;31m>>>>>>>[m bc496f5 (feat(KKRAT-21): implement navigation bar and mobile menu)
+[35mREADME.md[m[36m:[m[32m49[m[36m:[m[1;31m<<<<<<<[m HEAD
+[35mREADME.md[m[36m:[m[32m50[m[36m:[m[1;31m=======[m
+[35mREADME.md[m[36m:[m[32m52[m[36m:[m[1;31m>>>>>>>[m bc496f5 (feat(KKRAT-21): implement navigation bar and mobile menu)
+[35mREADME.md[m[36m:[m[32m61[m[36m:[m[1;31m<<<<<<<[m HEAD
+[35mREADME.md[m[36m:[m[32m63[m[36m:[m[1;31m=======[m
+[35mREADME.md[m[36m:[m[32m65[m[36m:[m[1;31m>>>>>>>[m bc496f5 (feat(KKRAT-21): implement navigation bar and mobile menu)
+[35mREADME.md[m[36m:[m[32m80[m[36m:[m[1;31m<<<<<<<[m HEAD
+[35mREADME.md[m[36m:[m[32m88[m[36m:[m[1;31m=======[m
+[35mREADME.md[m[36m:[m[32m96[m[36m:[m[1;31m>>>>>>>[m bc496f5 (feat(KKRAT-21): implement navigation bar and mobile menu)
+[35mdocs/JIRA-BREAKDOWN.md[m[36m:[m[32m75[m[36m:[m[1;31m<<<<<<<[m HEAD
+[35mdocs/JIRA-BREAKDOWN.md[m[36m:[m[32m77[m[36m:[m[1;31m=======[m
+[35mdocs/JIRA-BREAKDOWN.md[m[36m:[m[32m79[m[36m:[m[1;31m>>>>>>>[m bc496f5 (feat(KKRAT-21): implement navigation bar and mobile menu)
+[35mdocs/JIRA-BREAKDOWN.md[m[36m:[m[32m85[m[36m:[m[1;31m<<<<<<<[m HEAD
+[35mdocs/JIRA-BREAKDOWN.md[m[36m:[m[32m87[m[36m:[m[1;31m=======[m
+[35mdocs/JIRA-BREAKDOWN.md[m[36m:[m[32m89[m[36m:[m[1;31m>>>>>>>[m bc496f5 (feat(KKRAT-21): implement navigation bar and mobile menu)
+[35mindex.html[m[36m:[m[32m29[m[36m:[m[1;31m=======[m
+[35msrc-backup/data/equipment.js[m[36m:[m[32m1[m[36m:[m// [1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m===
+[35msrc-backup/data/equipment.js[m[36m:[m[32m4[m[36m:[m// [1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m===
+[35msrc-backup/data/services.js[m[36m:[m[32m1[m[36m:[m// [1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m===
+[35msrc-backup/data/services.js[m[36m:[m[32m3[m[36m:[m// [1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m===
+[35msrc-backup/data/site.js[m[36m:[m[32m1[m[36m:[m// [1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m===
+[35msrc-backup/data/site.js[m[36m:[m[32m3[m[36m:[m// [1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m===
+[35msrc-backup/style.css[m[36m:[m[32m1[m[36m:[m/* [1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m====
+[35msrc-backup/style.css[m[36m:[m[32m5[m[36m:[m   [1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m==== */
+[35msrc/components/ContactSection.vue[m[36m:[m[32m52[m[36m:[m[1;31m<<<<<<<[m HEAD
+[35msrc/components/ContactSection.vue[m[36m:[m[32m69[m[36m:[m[1;31m=======[m
+[35msrc/components/ContactSection.vue[m[36m:[m[32m75[m[36m:[m[1;31m>>>>>>>[m bc496f5 (feat(KKRAT-21): implement navigation bar and mobile menu)
+[35msrc/components/ContactSection.vue[m[36m:[m[32m82[m[36m:[m[1;31m<<<<<<<[m HEAD
+[35msrc/components/ContactSection.vue[m[36m:[m[32m84[m[36m:[m[1;31m=======[m
+[35msrc/components/ContactSection.vue[m[36m:[m[32m86[m[36m:[m[1;31m>>>>>>>[m bc496f5 (feat(KKRAT-21): implement navigation bar and mobile menu)
+[35msrc/components/ContactSection.vue[m[36m:[m[32m95[m[36m:[m[1;31m<<<<<<<[m HEAD
+[35msrc/components/ContactSection.vue[m[36m:[m[32m101[m[36m:[m[1;31m=======[m
+[35msrc/components/ContactSection.vue[m[36m:[m[32m105[m[36m:[m[1;31m>>>>>>>[m bc496f5 (feat(KKRAT-21): implement navigation bar and mobile menu)
+[35msrc/data/equipment.js[m[36m:[m[32m1[m[36m:[m// [1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m===
+[35msrc/data/equipment.js[m[36m:[m[32m4[m[36m:[m// [1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m===
+[35msrc/data/services.js[m[36m:[m[32m1[m[36m:[m// [1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m===
+[35msrc/data/services.js[m[36m:[m[32m3[m[36m:[m// [1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m===
+[35msrc/data/site.js[m[36m:[m[32m1[m[36m:[m// [1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m===
+[35msrc/data/site.js[m[36m:[m[32m3[m[36m:[m// [1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m===
+[35msrc/style.css[m[36m:[m[32m1[m[36m:[m/* [1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m====
+[35msrc/style.css[m[36m:[m[32m6[m[36m:[m   [1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m[1;31m=======[m==== */
