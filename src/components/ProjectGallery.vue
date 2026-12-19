@@ -60,3 +60,4 @@ const sizeClass = { wide: 'col-span-2', tall: 'row-span-2', banner: 'col-full' }
   grid-auto-rows: clamp(210px, 22vw, 260px); /* tinggi baris fluid, tanpa media query */
 }
 </style>
+
