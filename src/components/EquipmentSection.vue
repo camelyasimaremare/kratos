@@ -94,3 +94,4 @@ const selected = ref(null)
   color: var(--text-on-dark);
 }
 </style>
+
