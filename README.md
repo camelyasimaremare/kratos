@@ -1,10 +1,6 @@
 # KRATOS — Heavy Equipment Landing Page
 
-<<<<<<< HEAD
 Landing page marketing perusahaan alat berat. **Vue 3 (Composition API) + Vite**, tanpa backend sendiri.
-=======
-Landing page marketing perusahaan alat berat. **Vue 3 (Composition API) + Vite**, tanpa backend.
->>>>>>> bc496f5 (feat(KKRAT-21): implement navigation bar and mobile menu)
 
 ## Menjalankan
 
@@ -13,7 +9,6 @@ Landing page marketing perusahaan alat berat. **Vue 3 (Composition API) + Vite**
     npm run build     # build produksi
     npm run preview   # cek hasil build
 
-<<<<<<< HEAD
 ## Konfigurasi form kontak (EmailJS)
 
 Buat file `.env` di folder utama (sejajar dengan `package.json`):
@@ -25,8 +20,6 @@ Buat file `.env` di folder utama (sejajar dengan `package.json`):
 Nilainya diambil dari dashboard emailjs.com. File `.env` sudah masuk `.gitignore`
 sehingga tidak ikut ke Git. Setelah mengubah `.env`, jalankan ulang `npm run dev`.
 
-=======
->>>>>>> bc496f5 (feat(KKRAT-21): implement navigation bar and mobile menu)
 ## Struktur project
 
     src/
@@ -46,10 +39,6 @@ sehingga tidak ikut ke Git. Setelah mengubah `.env`, jalankan ulang `npm run dev
         Icon.vue  BrandLogo.vue                        <- elemen dasar reusable
       data/
         site.js  equipment.js  services.js             <- data statis (ubah konten di sini)
-<<<<<<< HEAD
-=======
-      utils/contact.js         link WhatsApp & Gmail
->>>>>>> bc496f5 (feat(KKRAT-21): implement navigation bar and mobile menu)
       composables/useCountUp.js
       directives/reveal.js
 
@@ -58,11 +47,7 @@ sehingga tidak ikut ke Git. Setelah mengubah `.env`, jalankan ulang `npm run dev
 **1. Component dipisah berdasarkan fungsi dan dipanggil ulang.**
 Contoh: `EquipmentCard.vue` ditulis sekali, dipanggil 5 kali lewat `v-for` di
 `EquipmentSection.vue`. Hal yang sama untuk `ServiceCard`, `FeatureCard`, `ProjectCard`,
-<<<<<<< HEAD
 dan `SectionHeading`. Data dipisah dari tampilan (folder `data/`).
-=======
-`FormField`, dan `SectionHeading`. Data dipisah dari tampilan (folder `data/`).
->>>>>>> bc496f5 (feat(KKRAT-21): implement navigation bar and mobile menu)
 
 **2. Responsive dikerjakan bersama tiap section, dan terpusat.**
 Aturan responsive yang umum ada di satu tempat: bagian 8 `src/style.css`.
@@ -77,7 +62,6 @@ Jarak section dan gutter memakai token `--section-py` dan `--gutter` yang diubah
 breakpoint. Media query yang tersisa di komponen hanya yang spesifik komponen tersebut
 (menu hamburger di `Navbar`, tombol scroll di `HeroSection`).
 
-<<<<<<< HEAD
 **3. Contact tanpa backend sendiri.**
 Form divalidasi di sisi browser (nama, email, pesan). Setelah valid, pesan dikirim lewat
 layanan EmailJS langsung dari browser ke email penerima, jadi tidak perlu membuat server
@@ -85,12 +69,3 @@ sendiri. Service ID, Template ID, dan Public Key dibaca dari file `.env`.
 
 ## Gambar
 Lihat `public/images/README.md`.
-=======
-**3. Contact tanpa backend.**
-Form divalidasi (nama, pesan; email opsional). Tombol **WhatsApp** membuka `wa.me` dengan
-pesan terisi, tombol **Gmail** membuka compose Gmail dengan penerima, subjek, dan isi terisi.
-Nomor dan email diambil dari `data/site.js`.
-
-## Gambar
-Lihat `public/images/README.md`.
->>>>>>> bc496f5 (feat(KKRAT-21): implement navigation bar and mobile menu)

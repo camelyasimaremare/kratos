@@ -22,8 +22,5 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
-<<<<<<< HEAD
 
 .env
-=======
->>>>>>> bc496f5 (feat(KKRAT-21): implement navigation bar and mobile menu)
